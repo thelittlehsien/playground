@@ -1,0 +1,75 @@
+<div class="lt-layout">
+  <header class="lt-topbar lt-container lt-py-4 lt-d-print-none">
+    <div class="lt-container-inner lt-d-flex lt-align-items-center lt-justify-content-between lt-w-100">
+      <div class="lt-d-flex lt-align-items-center">
+        <div class="logo">
+        <a title="Home" href="https://www.cleanhappens.com/">
+    <img src="{{settings.logo}}" />
+        </a>
+        
+        </div>
+      </div>
+
+      <button
+        class="lt-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-controls="user-nav"
+        x-data="{}"
+        x-bind:aria-expanded="$store.mobileMenu.isOpen"
+        x-bind:class="{'is-active': $store.mobileMenu.isOpen}"
+        x-on:click="$store.mobileMenu.isOpen = !$store.mobileMenu.isOpen"
+        x-on:keydown.escape="$store.mobileMenu.isOpen = false"
+        >
+        <span></span>
+      </button>
+
+      <nav
+        class="lt-topbar__controls lt-d-flex lt-flex-column lt-align-items-start lt-flex-lg-row lt-align-items-lg-center"
+        id="user-nav"
+        x-data="{}"
+        x-bind:class="{'is-active': $store.mobileMenu.isOpen}"
+        x-on:keydown.escape="$store.mobileMenu.isOpen = false">
+          
+        <a class="lt-topbar__link"
+ {{!-- change the link below to main website/dtc --}}
+              href="https://www.cleanhappens.com/collections/all">
+            
+                Shop All
+
+            
+          </a>
+        
+          <a class="lt-topbar__link"
+ {{!-- change the link --}}
+              href="https://www.cleanhappens.com/collections/best-selling-products">
+            
+              Best Sellers
+
+            
+          </a>
+        
+<a class="lt-topbar__link"
+ {{!-- change the link --}}
+              href="https://www.cleanhappens.com/pages/contact-us">
+            
+              Contact Us
+
+
+            
+          </a>
+
+        
+        <a class="lt-topbar__link"
+ {{!-- change the link --}}
+              href="https://www.cleanhappens.com/">
+            
+             Wholesale
+
+
+            
+          </a>
+
+      </nav>
+    </div>
+  </header>
+  

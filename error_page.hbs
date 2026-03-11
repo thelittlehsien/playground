@@ -1,0 +1,26 @@
+<script type="module" src="https://unpkg.com/x-frame-bypass"></script>
+<div class="container-divider"></div>
+<div id="main-content" class="error-page">
+  <h1>{{t ''}}Looks like you encountered a bug
+</h1>
+
+  {{#is error 'unauthorized'}}
+    <h3>{{link 'sign_in'}}</h3>
+  {{/is}}
+
+  {{#is error 'forbidden'}}
+    <h3>{{t 'not_authorized'}}</h3>
+  {{/is}}
+
+  {{#is error 'not_found'}}
+   {{t 'mistyped_address_or_moved_page'}}
+  {{/is}}
+  
+  {{#link 'help_center'}}
+<p>   <i class="fas fa-arrow-left"></i> {{t 'back_to_homepage'}}  </p> 
+  {{/link}}
+  
+  <span> 
+     <img src="{{asset 'error_page.svg'}}" width="50%" height="30%">     <img>
+  </span>
+</div>
